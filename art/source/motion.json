@@ -1,0 +1,31 @@
+{
+  "width": 960,
+  "fps": 20,
+  "duration": 5.4,
+  "colors": 224,
+  "dither": "none",
+  "max_size_mb": 4.95,
+  "description": "Follow the measured strips from the scan, fan them out in depth and hold the redacted letter.",
+  "timings": {
+    "endHold": [
+      0,
+      0.65
+    ],
+    "reset": [
+      0.65,
+      1.05
+    ],
+    "scan": [
+      1.35,
+      1.95
+    ],
+    "assembly": [
+      1.96,
+      3.86
+    ],
+    "hold": [
+      3.86,
+      5.4
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08191d">
+  <title>AI Spy Files · The Invitation</title>
+  <meta name="description" content="Should you go on the date? Put a shredded letter back together, look through static and read the light. A playable mystery from unpackAI.">
+  <meta property="og:image" content="https://faizer1989.github.io/ai-spy-files/assets/invitation.jpg">
+  <meta property="og:title" content="AI Spy Files · The Invitation">
+  <meta property="og:description" content="A shredded invitation, a locked archive and a date at the old lighthouse. Can you crack the case?">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="preload" href="./fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <img class="brand" width="164" height="35" src="./assets/brand.svg" alt="AI Spy Files">
+    <nav aria-label="Case progress" id="steps">
+      <button type="button" aria-current="step" value="0"><b>1</b>Letter</button>
+      <button type="button" disabled value="1"><b>2</b>Static</button>
+      <button type="button" disabled value="2"><b>3</b>Beacon</button>
+    </nav>
+    <a href="https://github.com/faizer1989/ai-spy-files" class="repo">GitHub <svg aria-hidden="true"><use href="./assets/icons.svg#arrow-up-right"/></svg></a>
+  </header>
+  <main id="stage">
+    <h1 id="title" tabindex="-1">The invitation</h1>
+    <div id="visual" class="visual"></div>
+    <section class="desk" aria-labelledby="title">
+      <div id="copy"></div>
+      <div id="actions"></div>
+      <p id="notice" role="status"></p>
+      <div id="recovery"></div>
+      <noscript><p>This case needs JavaScript to replay the clues. <a href="https://github.com/faizer1989/ai-spy-files/tree/main/lab">Use the original files instead</a>.</p></noscript>
+    </section>
+  </main>
+  <footer>
+    <span>An <strong>unpackAI</strong> mystery</span>
+    <a id="about" href="https://github.com/faizer1989/ai-spy-files/blob/main/CREDITS.md">Sources &amp; credits</a>
+  </footer>
+  <dialog aria-labelledby="letter-title" id="reader">
+    <form method="dialog">
+      <h2 id="letter-title">The recovered letter</h2>
+      <button autofocus>Close <svg aria-hidden="true"><use href="./assets/icons.svg#x"/></svg></button>
+    </form>
+    <img src="./assets/letter.webp" loading="lazy" width="1728" height="2232" alt="The reconstructed handwritten page. The full text follows below.">
+    <details>
+      <summary>Read as text</summary>
+      <article>
+        <p>Dear Clementine,</p>
+        <p>I have rewritten this letter four times and it still does not say what I mean. So here is the short version. I like you. A lot.</p>
+        <p>Meet me at the old lighthouse on Saturday at 6:40 in the evening. I will bring the lemon cake you like and the blue umbrella, just in case.</p>
+        <p>If you would rather not, leave a paper boat on my windowsill and I will never mention it again.</p>
+        <p>Yours, a little nervously,<br>Barnaby</p>
+        <p>P.S. The password to the treehouse is still MOONBEAM.</p>
+      </article>
+    </details>
+  </dialog>
+</body>
+</html>
